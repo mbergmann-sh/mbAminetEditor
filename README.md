@@ -87,8 +87,12 @@ Tests, no internet needed:
 
 **Test status:** The program is built and tested on Ubuntu 24.04. The Windows
 installer has been tested on Windows, including uninstalling and reinstalling.
-The macOS script, Debian 13 and unpacking on a real Amiga are still untested.
-Please report your experience as an [issue](https://github.com/mbergmann-sh/mbAminetEditor/issues).
+Archives made with it unpack without problems on AmigaOS 3.2.3 with `lha.run`
+from Aminet, and the unpacked programs run: in WinUAE, on a Pi 400 with PI4000
+and on a real Amiga 500+ with PiStorm and FrameThrower. Uploading has
+only been tested against a local FTP server so far. The macOS script and Debian 13
+are still untested. Please report your experience as an
+[issue](https://github.com/mbergmann-sh/mbAminetEditor/issues).
 
 ## Installers
 

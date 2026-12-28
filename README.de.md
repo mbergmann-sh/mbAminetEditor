@@ -87,7 +87,11 @@ Tests, ohne Internet:
 
 **Stand der Tests:** Gebaut und getestet ist das Programm unter Ubuntu 24.04.
 Der Windows-Installer ist unter Windows getestet, auch Deinstallation und
-Neuinstallation. Das macOS-Skript, Debian 13 und das Entpacken auf einem echten Amiga sind noch nicht erprobt.
+Neuinstallation. Die erzeugten Archive lassen sich unter AmigaOS 3.2.3 mit
+`lha.run` aus dem Aminet problemlos entpacken, und die Programme laufen: in
+WinUAE, auf einem Pi 400 mit PI4000 und auf einem echten Amiga 500+ mit PiStorm
+und FrameThrower. Das Hochladen ist bisher nur mit einem lokalen
+FTP-Server getestet. Das macOS-Skript und Debian 13 sind noch nicht erprobt.
 Rückmeldungen bitte als
 [Issue](https://github.com/mbergmann-sh/mbAminetEditor/issues).
 
