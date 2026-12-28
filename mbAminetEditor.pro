@@ -9,7 +9,7 @@ CONFIG   -= debug_and_release
 
 TEMPLATE  = app
 TARGET    = mbAminetEditor
-VERSION   = 1.2.0
+VERSION   = 1.2.1
 DEFINES  += APP_VERSION=\\\"$$VERSION\\\" QT_NO_CAST_FROM_BYTEARRAY
 
 include(src/core.pri)

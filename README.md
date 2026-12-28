@@ -12,7 +12,7 @@ Qt 6.
 
 ![Main window](docs/screenshot-en.png)
 
-Version 1.2.0, © 2026 Michael Bergmann, GPL-3.0-or-later (see `LICENSE`).
+Version 1.2.1, © 2026 Michael Bergmann, GPL-3.0-or-later (see `LICENSE`).
 
 ## Download
 
@@ -59,7 +59,8 @@ Every archive is unpacked once as a test after packing. Links as well as
 The directory `Apps/mbChess` belongs to the icon `Apps/mbChess.info`. The icon is
 stored next to the directory in the archive. If it is missing, the program adds
 its own drawer icon under that name to the archive; nothing changes on disk.
-`resources/make_drawer_icon.py` generates that icon.
+On AmigaOS 3.5 and newer it is a color icon with a Boing Ball, on older systems a
+classic four-color icon. `resources/make_drawer_icon.py` generates both.
 
 All files get the Amiga protection bits `rwed`. The packer does not set the
 script bit (`s`).
@@ -105,7 +106,7 @@ All scripts put their result in `Output/`. The version number is set in
     bash deploy/build_debian.sh
 
 The package name contains the codename of the system it was built on, for example
-`mbamineteditor_1.2.0_amd64-trixie.deb`. Build it separately on each target
+`mbamineteditor_1.2.1_amd64-trixie.deb`. Build it separately on each target
 system.
 
 ### Windows

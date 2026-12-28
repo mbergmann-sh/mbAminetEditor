@@ -12,7 +12,7 @@ mit C++17 und Qt 6 geschrieben.
 
 ![Hauptfenster](docs/screenshot-de.png)
 
-Version 1.2.0, © 2026 Michael Bergmann, GPL-3.0-or-later (siehe `LICENSE`).
+Version 1.2.1, © 2026 Michael Bergmann, GPL-3.0-or-later (siehe `LICENSE`).
 
 ## Download
 
@@ -59,7 +59,9 @@ werden Verknüpfungen sowie `.DS_Store`, `._*`, `Thumbs.db` und `desktop.ini`.
 Zum Verzeichnis `Apps/mbChess` gehört das Icon `Apps/mbChess.info`. Es kommt
 neben dem Verzeichnis ins Archiv. Fehlt es, legt das Programm ein eigenes
 Schubladen-Icon unter diesem Namen ins Archiv; auf der Platte ändert sich
-nichts. Das Icon erzeugt `resources/make_drawer_icon.py`.
+nichts. Ab AmigaOS 3.5 ist es ein farbiges Icon mit Boing Ball, auf
+älteren Systemen ein klassisches in vier Farben. Beide erzeugt
+`resources/make_drawer_icon.py`.
 
 Alle Dateien erhalten die Amiga-Schutzbits `rwed`. Das Skript-Bit (`s`) setzt
 der Packer nicht.
@@ -106,7 +108,7 @@ Alle Skripte legen ihr Ergebnis in `Output/` ab. Die Versionsnummer steht in
     bash deploy/build_debian.sh
 
 Das Paket trägt den Codenamen des Systems, auf dem es gebaut wurde, zum
-Beispiel `mbamineteditor_1.2.0_amd64-trixie.deb`. Bitte auf jedem Zielsystem
+Beispiel `mbamineteditor_1.2.1_amd64-trixie.deb`. Bitte auf jedem Zielsystem
 einzeln bauen.
 
 ### Windows
