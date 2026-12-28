@@ -14,6 +14,12 @@ mit C++17 und Qt 6 geschrieben.
 
 Version 1.2.0, © 2026 Michael Bergmann, GPL-3.0-or-later (siehe `LICENSE`).
 
+## Download
+
+Installer für Windows (64 Bit) und Ubuntu 24.04 liegen auf der
+[Release-Seite](https://github.com/mbergmann-sh/mbAminetEditor/releases/latest).
+Für andere Systeme siehe [Bauen](#bauen).
+
 ## Bedienung
 
 1. Unter **Bearbeiten > Voreinstellungen** einmalig Author, Uploader und
@@ -80,8 +86,8 @@ Tests, ohne Internet:
     qmake6 ../tests/tests.pro && make && ./tst_core
 
 **Stand der Tests:** Gebaut und getestet ist das Programm unter Ubuntu 24.04.
-Windows-Build und Installer liefen bisher nur unter Wine. Das macOS-Skript,
-Debian 13 und das Entpacken auf einem echten Amiga sind noch nicht erprobt.
+Der Windows-Installer ist unter Windows getestet, auch Deinstallation und
+Neuinstallation. Das macOS-Skript, Debian 13 und das Entpacken auf einem echten Amiga sind noch nicht erprobt.
 Rückmeldungen bitte als
 [Issue](https://github.com/mbergmann-sh/mbAminetEditor/issues).
 

@@ -14,6 +14,12 @@ Qt 6.
 
 Version 1.2.0, © 2026 Michael Bergmann, GPL-3.0-or-later (see `LICENSE`).
 
+## Download
+
+Installers for Windows (64-bit) and Ubuntu 24.04 are on the
+[releases page](https://github.com/mbergmann-sh/mbAminetEditor/releases/latest).
+For other systems, see [Building](#building).
+
 ## Usage
 
 1. Enter author, uploader and output directory once under **Edit >
@@ -80,9 +86,9 @@ Tests, no internet needed:
     qmake6 ../tests/tests.pro && make && ./tst_core
 
 **Test status:** The program is built and tested on Ubuntu 24.04. The Windows
-build and installer have only run under Wine so far. The macOS script, Debian 13
-and unpacking on a real Amiga are still untested. Please report your experience
-as an [issue](https://github.com/mbergmann-sh/mbAminetEditor/issues).
+installer has been tested on Windows, including uninstalling and reinstalling.
+The macOS script, Debian 13 and unpacking on a real Amiga are still untested.
+Please report your experience as an [issue](https://github.com/mbergmann-sh/mbAminetEditor/issues).
 
 ## Installers
 
