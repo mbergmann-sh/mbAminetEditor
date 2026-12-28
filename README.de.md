@@ -12,7 +12,7 @@ mit C++17 und Qt 6 geschrieben.
 
 ![Hauptfenster](docs/screenshot-de.png)
 
-Version 1.2.1, © 2026 Michael Bergmann, GPL-3.0-or-later (siehe `LICENSE`).
+Version 1.2.2, © 2026 Michael Bergmann, GPL-3.0-or-later (siehe `LICENSE`).
 
 ## Download
 
@@ -108,7 +108,7 @@ Alle Skripte legen ihr Ergebnis in `Output/` ab. Die Versionsnummer steht in
     bash deploy/build_debian.sh
 
 Das Paket trägt den Codenamen des Systems, auf dem es gebaut wurde, zum
-Beispiel `mbamineteditor_1.2.1_amd64-trixie.deb`. Bitte auf jedem Zielsystem
+Beispiel `mbamineteditor_1.2.2_amd64-trixie.deb`. Bitte auf jedem Zielsystem
 einzeln bauen.
 
 ### Windows

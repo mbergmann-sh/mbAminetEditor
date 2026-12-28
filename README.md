@@ -12,7 +12,7 @@ Qt 6.
 
 ![Main window](docs/screenshot-en.png)
 
-Version 1.2.1, © 2026 Michael Bergmann, GPL-3.0-or-later (see `LICENSE`).
+Version 1.2.2, © 2026 Michael Bergmann, GPL-3.0-or-later (see `LICENSE`).
 
 ## Download
 
@@ -106,7 +106,7 @@ All scripts put their result in `Output/`. The version number is set in
     bash deploy/build_debian.sh
 
 The package name contains the codename of the system it was built on, for example
-`mbamineteditor_1.2.1_amd64-trixie.deb`. Build it separately on each target
+`mbamineteditor_1.2.2_amd64-trixie.deb`. Build it separately on each target
 system.
 
 ### Windows

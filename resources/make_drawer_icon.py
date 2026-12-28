@@ -195,11 +195,9 @@ def shadow_pixel(solid, x, y):
     def covered(k):
         return x >= k and y >= k and solid[y - k, x - k]
 
-    even = (x + y) % 2 == 0
-    if y > 14 and (covered(1) or covered(2)):
-        if even or covered(1):
-            return (70, 70, 78, 255)
-    elif y > 14 and covered(3) and even:
+    if y > 14 and covered(1):
+        return (70, 70, 78, 255)
+    if y > 14 and covered(2) and (x + y) % 2 == 0:
         return (110, 110, 118, 255)
     return (0, 0, 0, 0)
 
