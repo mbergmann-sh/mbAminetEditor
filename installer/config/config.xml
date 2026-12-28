@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Installer>
+    <Name>mbAminetEditor</Name>
+    <Version>@VERSION@</Version>
+    <Title>mbAminetEditor @VERSION@ (@ARCH@)</Title>
+    <Publisher>Michael Bergmann</Publisher>
+    <StartMenuDir>mbAminetEditor</StartMenuDir>
+    <TargetDir>C:/mbAmineteditor</TargetDir>
+    <RemoveTargetDir>false</RemoveTargetDir>
+    <InstallerApplicationIcon>mbAminetEditor</InstallerApplicationIcon>
+    <WizardStyle>Modern</WizardStyle>
+    <MaintenanceToolName>Uninstall</MaintenanceToolName>
+    <SupportsModify>false</SupportsModify>
+    <ControlScript>controlscript.qs</ControlScript>
+    <RunProgram>@TargetDir@/mbAminetEditor.exe</RunProgram>
+    <RunProgramDescription>mbAminetEditor starten</RunProgramDescription>
+    <AllowNonAsciiCharacters>true</AllowNonAsciiCharacters>
+    <AllowSpaceInPath>true</AllowSpaceInPath>
+</Installer>

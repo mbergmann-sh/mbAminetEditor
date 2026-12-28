@@ -1,0 +1,18 @@
+mbamineteditor (1.2.0) unstable; urgency=medium
+
+  * Windows: run windeployqt and build the installer from the release build,
+    also in Qt Creator. No functional changes on Debian.
+
+ -- Michael Bergmann <mbergmann-sh@gmx.de>  Mon, 28 Dec 2026 21:00:00 +0100
+
+mbamineteditor (1.1.0) unstable; urgency=medium
+
+  * Add a built-in drawer icon if the directory has no .info file.
+
+ -- Michael Bergmann <mbergmann-sh@gmx.de>  Mon, 28 Dec 2026 18:30:00 +0100
+
+mbamineteditor (1.0.0) unstable; urgency=medium
+
+  * Initial release.
+
+ -- Michael Bergmann <mbergmann-sh@gmx.de>  Mon, 28 Dec 2026 16:00:00 +0100

@@ -1,0 +1,28 @@
+#!/usr/bin/make -f
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+include /usr/share/dpkg/buildflags.mk
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	mkdir -p build-app build-tests
+	cd build-app && qmake6 ../mbAminetEditor.pro PREFIX=/usr CONFIG+=nostrip \
+	    "QMAKE_CXXFLAGS_RELEASE=$(CPPFLAGS) $(CXXFLAGS)" \
+	    "QMAKE_LFLAGS_RELEASE=$(LDFLAGS)"
+	cd build-tests && qmake6 ../tests/tests.pro
+
+override_dh_auto_build:
+	$(MAKE) -C build-app
+
+override_dh_auto_test:
+ifeq (,$(filter nocheck,$(DEB_BUILD_OPTIONS)))
+	$(MAKE) -C build-tests
+	cd build-tests && ./tst_core
+endif
+
+override_dh_auto_install:
+	$(MAKE) -C build-app install INSTALL_ROOT=$(CURDIR)/debian/mbamineteditor
+
+override_dh_auto_clean:
+	rm -rf build-app build-tests

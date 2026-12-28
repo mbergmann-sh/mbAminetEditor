@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=mbAminetEditor
+GenericName=Aminet package editor
+GenericName[de]=Editor für Aminet-Pakete
+Comment=Create, check and upload packages for Aminet
+Comment[de]=Pakete für das Aminet erstellen, prüfen und hochladen
+Exec=mbamineteditor
+Icon=mbamineteditor
+Terminal=false
+Categories=Utility;
+Keywords=Amiga;Aminet;LhA;readme;
+StartupWMClass=mbamineteditor

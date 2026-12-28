@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package>
+    <DisplayName>mbAminetEditor</DisplayName>
+    <Description>Creates, checks and uploads packages for Aminet.</Description>
+    <Description xml:lang="de">Erstellt, pr&#252;ft und l&#228;dt Pakete f&#252;r das Aminet hoch.</Description>
+    <Version>@VERSION@</Version>
+    <ReleaseDate>2026-12-28</ReleaseDate>
+    <Licenses>
+        <License name="GNU General Public License 3" file="LICENSE.txt"/>
+    </Licenses>
+    <Script>installscript.qs</Script>
+    <Default>true</Default>
+    <ForcedInstallation>true</ForcedInstallation>
+</Package>

@@ -1,0 +1,20 @@
+Source: mbamineteditor
+Section: utils
+Priority: optional
+Maintainer: Michael Bergmann <mbergmann-sh@gmx.de>
+Build-Depends: debhelper-compat (= 13),
+               qt6-base-dev,
+               qt6-l10n-tools,
+               qt6-tools-dev-tools
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+
+Package: mbamineteditor
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends}
+Recommends: qt6-translations-l10n
+Description: editor for Aminet upload packages
+ mbAminetEditor creates packages for Aminet, the software archive for the
+ Amiga. It packs a directory and its icon file into an LhA archive, writes the
+ matching readme file, checks both against the Aminet rules and uploads them
+ by FTP.

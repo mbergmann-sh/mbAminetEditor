@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/amiga">
+        <file>drawer.info</file>
+    </qresource>
+</RCC>
